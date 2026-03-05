@@ -10,7 +10,6 @@ filepath = ''
 
 def get_translation(text):
     try:
-        # Brezplačen prevod preko Google Translate motorja
         prevod = GoogleTranslator(source='en', target='sl').translate(text)
         return prevod
     except Exception as e:
