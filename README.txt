@@ -1,0 +1,4 @@
+This is a very simple python script that essentially goes through the xml structure of a .ts file. 
+It looks for any elements that are of type unfinished, then presents you with an original word, an "AI" suggestion (it's just google translate for faster working) and then expects an input. Input can either be a translated word/sentance/phrase or you can alternatively input 'a' to save the google translate version or 'q' to quit on that phrase. Since all progress is saved after every update you can quit anywhere and pick right back up where you left it the previous time.
+
+I haven't tested it with any other programs but I'd love to see if it can be modified to work on any translating files.
